@@ -1,0 +1,86 @@
+OLX Marketing Tool - Setup Guide
+================================
+
+This package contains two professional software applications:
+
+1. OLX Marketing Tool (Main Software)
+2. Key Generator (License Management)
+
+SETUP INSTRUCTIONS:
+==================
+
+Method 1: Using Python (Recommended for Development)
+----------------------------------------------------
+1. Install Python 3.8 or higher
+2. Install required packages:
+   pip install requests beautifulsoup4 Pillow pyinstaller
+3. Run the software:
+   python olx_marketing_tool.py
+   python key_generator.py
+
+Method 2: Building Executables
+------------------------------
+1. Install Python and required packages
+2. Run the build script:
+   python build_simple.py
+3. Find executables in the 'dist' folder
+4. Run install.bat to install on Windows
+
+FILES INCLUDED:
+==============
+- olx_marketing_tool.py (Main software)
+- key_generator.py (Key generator)
+- requirements.txt (Python dependencies)
+- build_simple.py (Build script)
+- install.bat (Windows installer)
+- README.md (Documentation)
+- setup_guide.txt (This file)
+
+FEATURES:
+=========
+Main Software:
+- OLX platform connection
+- 15+ niche targeting options
+- Automated messaging system
+- Real-time statistics
+- Professional GUI interface
+- License validation
+- Settings management
+- Activity logging
+
+Key Generator:
+- Multiple license durations (1 month to 1 year)
+- Customer information management
+- Key export functionality
+- Professional interface
+
+USAGE:
+======
+1. Generate a license key using the Key Generator
+2. Run the main OLX Marketing Tool
+3. Enter your license key
+4. Connect to OLX with your credentials
+5. Select target niches
+6. Compose your marketing message
+7. Start automated marketing
+
+SUPPORT:
+========
+For technical support:
+Email: support@techbreak.com
+Company: Tech Break
+
+LICENSE:
+========
+This software requires a valid license key to operate.
+License keys can be generated using the provided Key Generator.
+
+DISCLAIMER:
+===========
+This software is for legitimate marketing purposes only.
+Users must comply with OLX's terms of service and applicable laws.
+Tech Break is not responsible for misuse of this software.
+
+Version: 1.0.0
+Build Date: 2024
+Developer: Tech Break
